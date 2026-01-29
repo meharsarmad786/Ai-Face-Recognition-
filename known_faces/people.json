@@ -1,0 +1,38 @@
+{
+  "ahmer": {
+    "role": "Developer",
+    "department": "Engineering",
+    "email": "ahmer@example.com",
+    "notes": "in trouble with the law"
+  },
+  "sermad": {
+    "role": "Designer",
+    "department": "Product",
+    "email": "sermad@example.com",
+    "notes": "only shows when the person is in the office"
+  },
+  "asad": {
+    "role": "Software Engineer",
+    "department": "Engineering",
+    "email": "asad@example.com",
+    "notes": "No Criminal record"
+  },
+  "ahmad": {
+    "role": "Software Engineer",
+    "department": "Engineering",
+    "email": "ahmad.engineer@example.com",
+    "notes": "Criminal record: 2 FIR"
+  },
+  "sarmad": {
+    "role": "Project Manager",
+    "department": "Engineering",
+    "email": "mahersarmad786@gmail.com",
+    "notes": "No Criminal record"
+  },
+  "Sample Person": {
+    "role": "Developer",
+    "department": "Engineering",
+    "email": "sample@example.com",
+    "notes": "Add your photo as known_faces/images/Sample Person.jpg to test"
+  }
+}
